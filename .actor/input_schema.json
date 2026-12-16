@@ -6,17 +6,20 @@
       "items": {
         "properties": {
           "companyName": {
-            "type": "string"
+            "type": "string",
+            "title": "Companyname"
           },
           "leverRegion": {
             "enum": [
               "us",
               "eu"
             ],
-            "type": "string"
+            "type": "string",
+            "title": "Leverregion"
           },
           "slug": {
-            "type": "string"
+            "type": "string",
+            "title": "Slug"
           },
           "source": {
             "enum": [
@@ -24,7 +27,8 @@
               "lever",
               "ashby"
             ],
-            "type": "string"
+            "type": "string",
+            "title": "Source"
           }
         },
         "required": [
