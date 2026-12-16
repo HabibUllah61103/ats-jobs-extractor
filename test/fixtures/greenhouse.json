@@ -1,0 +1,40 @@
+{
+  "jobs": [
+    {
+      "absolute_url": "https://job-boards.greenhouse.io/acme/jobs/123",
+      "content": "&lt;p&gt;Build things. Contact recruiter@acme.example&lt;/p&gt;",
+      "departments": [
+        {
+          "name": "Engineering"
+        }
+      ],
+      "first_published": "2026-12-10T10:00:00-05:00",
+      "id": 123,
+      "location": {
+        "name": "Remote - US"
+      },
+      "offices": [
+        {
+          "name": "Remote"
+        }
+      ],
+      "title": "Senior Software Engineer",
+      "updated_at": "2026-12-12T10:00:00-05:00"
+    },
+    {
+      "absolute_url": "https://job-boards.greenhouse.io/acme/jobs/124",
+      "departments": [
+        {
+          "name": "Operations"
+        }
+      ],
+      "first_published": "2026-11-01T10:00:00Z",
+      "id": 124,
+      "location": {
+        "name": "London"
+      },
+      "title": "Office Manager",
+      "updated_at": "2026-11-02T10:00:00Z"
+    }
+  ]
+}

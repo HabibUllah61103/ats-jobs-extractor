@@ -1,0 +1,116 @@
+{
+  "properties": {
+    "boards": {
+      "description": "Public ATS boards to monitor. Slug is the token in the careers URL: job-boards.greenhouse.io/{slug}, jobs.lever.co/{slug}, jobs.ashbyhq.com/{slug}. Up to 100 boards per run.",
+      "editor": "json",
+      "items": {
+        "properties": {
+          "companyName": {
+            "type": "string"
+          },
+          "leverRegion": {
+            "enum": [
+              "us",
+              "eu"
+            ],
+            "type": "string"
+          },
+          "slug": {
+            "type": "string"
+          },
+          "source": {
+            "enum": [
+              "greenhouse",
+              "lever",
+              "ashby"
+            ],
+            "type": "string"
+          }
+        },
+        "required": [
+          "source",
+          "slug"
+        ],
+        "type": "object"
+      },
+      "prefill": [
+        {
+          "slug": "stripe",
+          "source": "greenhouse"
+        },
+        {
+          "slug": "palantir",
+          "source": "lever"
+        },
+        {
+          "slug": "linear",
+          "source": "ashby"
+        }
+      ],
+      "title": "Company boards",
+      "type": "array"
+    },
+    "departments": {
+      "editor": "stringList",
+      "prefill": [],
+      "title": "Departments / teams (contains any)",
+      "type": "array"
+    },
+    "excludeKeywords": {
+      "editor": "stringList",
+      "prefill": [],
+      "title": "Exclude keywords",
+      "type": "array"
+    },
+    "includeDescription": {
+      "default": false,
+      "description": "Adds plain-text description. Larger dataset, same per-job price. Personal emails in descriptions are redacted.",
+      "title": "Include full description text",
+      "type": "boolean"
+    },
+    "keywords": {
+      "description": "Example: engineer, designer, data. Empty returns all jobs.",
+      "editor": "stringList",
+      "prefill": [],
+      "title": "Keywords (title/department contains any)",
+      "type": "array"
+    },
+    "locations": {
+      "description": "Example: Remote, London, United States.",
+      "editor": "stringList",
+      "prefill": [],
+      "title": "Locations (contains any)",
+      "type": "array"
+    },
+    "maxJobs": {
+      "minimum": 1,
+      "prefill": 1000,
+      "title": "Max jobs total",
+      "type": "integer"
+    },
+    "maxJobsPerBoard": {
+      "minimum": 1,
+      "prefill": 200,
+      "title": "Max jobs per board",
+      "type": "integer"
+    },
+    "postedAfter": {
+      "description": "Only jobs published/updated at or after this date, e.g. 2026-12-01. Use for daily new-job monitoring.",
+      "editor": "textfield",
+      "prefill": "",
+      "title": "Posted after (ISO date)",
+      "type": "string"
+    },
+    "remoteOnly": {
+      "default": false,
+      "title": "Remote only",
+      "type": "boolean"
+    }
+  },
+  "required": [
+    "boards"
+  ],
+  "schemaVersion": 1,
+  "title": "ATS Jobs Extractor input",
+  "type": "object"
+}

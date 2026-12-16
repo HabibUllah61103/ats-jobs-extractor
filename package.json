@@ -1,0 +1,23 @@
+{
+  "dependencies": {
+    "apify": "^3.4.0"
+  },
+  "description": "Unified Greenhouse, Lever and Ashby public job board extractor for Apify",
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.7.0"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "main": "dist/main.js",
+  "name": "ats-jobs-extractor",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "start": "node dist/main.js",
+    "test": "npm run build && node --test test/*.test.mjs",
+    "typecheck": "tsc -p tsconfig.json --noEmit"
+  },
+  "type": "module",
+  "version": "0.1.0"
+}

@@ -1,0 +1,172 @@
+{
+  "actorSpecification": 1,
+  "fields": {
+    "properties": {
+      "applyUrl": {
+        "title": "Apply URL",
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "boardSlug": {
+        "title": "Board slug",
+        "type": "string"
+      },
+      "company": {
+        "title": "Company",
+        "type": "string"
+      },
+      "department": {
+        "title": "Department",
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "descriptionText": {
+        "title": "Description",
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "employmentType": {
+        "title": "Employment type",
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "id": {
+        "title": "ID",
+        "type": "string"
+      },
+      "isRemote": {
+        "title": "Remote",
+        "type": "boolean"
+      },
+      "jobUrl": {
+        "title": "Job URL",
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "location": {
+        "title": "Location",
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "locations": {
+        "items": {
+          "type": "string"
+        },
+        "title": "All locations",
+        "type": "array"
+      },
+      "publishedAt": {
+        "format": "date-time",
+        "title": "Published at",
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "salary": {
+        "title": "Salary",
+        "type": [
+          "object",
+          "null"
+        ]
+      },
+      "scrapedAt": {
+        "format": "date-time",
+        "title": "Scraped at",
+        "type": "string"
+      },
+      "source": {
+        "title": "ATS source",
+        "type": "string"
+      },
+      "team": {
+        "title": "Team",
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "title": {
+        "title": "Job title",
+        "type": "string"
+      },
+      "updatedAt": {
+        "format": "date-time",
+        "title": "Updated at",
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "workplaceType": {
+        "title": "Workplace type",
+        "type": [
+          "string",
+          "null"
+        ]
+      }
+    },
+    "type": "object"
+  },
+  "views": {
+    "overview": {
+      "display": {
+        "component": "table",
+        "properties": {
+          "company": {
+            "format": "text",
+            "label": "Company"
+          },
+          "department": {
+            "format": "text",
+            "label": "Department"
+          },
+          "isRemote": {
+            "format": "boolean",
+            "label": "Remote"
+          },
+          "jobUrl": {
+            "format": "link",
+            "label": "Job URL"
+          },
+          "location": {
+            "format": "text",
+            "label": "Location"
+          },
+          "publishedAt": {
+            "format": "date",
+            "label": "Published"
+          },
+          "title": {
+            "format": "text",
+            "label": "Title"
+          }
+        }
+      },
+      "title": "Jobs overview",
+      "transformation": {
+        "fields": [
+          "company",
+          "title",
+          "department",
+          "location",
+          "isRemote",
+          "publishedAt",
+          "jobUrl"
+        ]
+      }
+    }
+  }
+}

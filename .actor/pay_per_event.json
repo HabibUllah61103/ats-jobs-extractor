@@ -1,0 +1,14 @@
+[
+  {
+    "eventDescription": "Charged once per run start (per GB of memory).",
+    "eventName": "apify-actor-start",
+    "eventTitle": "Actor start",
+    "priceUsd": 5e-05
+  },
+  {
+    "eventDescription": "One normalized open job saved to the dataset after filters and dedupe. Failed boards and filtered-out jobs are free.",
+    "eventName": "job-delivered",
+    "eventTitle": "Job delivered",
+    "priceUsd": 0.0015
+  }
+]

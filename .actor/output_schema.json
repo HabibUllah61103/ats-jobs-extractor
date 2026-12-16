@@ -1,0 +1,11 @@
+{
+  "actorOutputSchemaVersion": 1,
+  "properties": {
+    "dataset": {
+      "template": "{{links.apiDefaultDatasetUrl}}/items",
+      "title": "Jobs dataset",
+      "type": "string"
+    }
+  },
+  "title": "ATS Jobs Extractor output"
+}

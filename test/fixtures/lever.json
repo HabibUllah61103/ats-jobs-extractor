@@ -1,0 +1,27 @@
+[
+  {
+    "applyUrl": "https://jobs.lever.co/acme/abc-1/apply",
+    "categories": {
+      "allLocations": [
+        "Berlin",
+        "Remote - EU"
+      ],
+      "commitment": "Full-time",
+      "department": "Design",
+      "location": "Berlin",
+      "team": "Product"
+    },
+    "createdAt": 1796983200000,
+    "descriptionPlain": "Design product.",
+    "hostedUrl": "https://jobs.lever.co/acme/abc-1",
+    "id": "abc-1",
+    "salaryRange": {
+      "currency": "EUR",
+      "interval": "per-year-salary",
+      "max": 80000,
+      "min": 60000
+    },
+    "text": "Product Designer",
+    "workplaceType": "hybrid"
+  }
+]

@@ -1,0 +1,27 @@
+{
+  "apiVersion": "1",
+  "jobs": [
+    {
+      "applyUrl": "https://jobs.ashbyhq.com/acme/ash-1/application",
+      "compensation": {
+        "compensationTierSummary": "$150K - $190K"
+      },
+      "department": "Engineering",
+      "descriptionPlain": "Build pipelines.",
+      "employmentType": "FullTime",
+      "id": "ash-1",
+      "isRemote": true,
+      "jobUrl": "https://jobs.ashbyhq.com/acme/ash-1",
+      "location": "Remote",
+      "publishedAt": "2026-12-14T09:00:00.000Z",
+      "secondaryLocations": [
+        {
+          "location": "New York"
+        }
+      ],
+      "team": "Data",
+      "title": "Data Engineer",
+      "workplaceType": "Remote"
+    }
+  ]
+}
