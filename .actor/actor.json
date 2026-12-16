@@ -16,5 +16,9 @@
   "input": "./input_schema.json",
   "name": "ats-jobs-extractor",
   "title": "ATS Jobs Extractor: Greenhouse, Lever & Ashby",
-  "version": "0.1"
+  "version": "0.1",
+  "output": "./output_schema.json",
+  "storages": {
+    "dataset": "./dataset_schema.json"
+  }
 }
