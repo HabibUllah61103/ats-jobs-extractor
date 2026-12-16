@@ -19,5 +19,9 @@
     "typecheck": "tsc -p tsconfig.json --noEmit"
   },
   "type": "module",
-  "version": "0.1.0"
+  "version": "0.1.0",
+  "overrides": {
+    "entities": "4.5.0",
+    "htmlparser2": "8.0.2"
+  }
 }
