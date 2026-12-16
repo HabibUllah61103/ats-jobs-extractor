@@ -7,7 +7,8 @@
         "properties": {
           "companyName": {
             "type": "string",
-            "title": "Companyname"
+            "title": "Companyname",
+            "description": "companyName value."
           },
           "leverRegion": {
             "enum": [
@@ -15,11 +16,13 @@
               "eu"
             ],
             "type": "string",
-            "title": "Leverregion"
+            "title": "Leverregion",
+            "description": "leverRegion value."
           },
           "slug": {
             "type": "string",
-            "title": "Slug"
+            "title": "Slug",
+            "description": "slug value."
           },
           "source": {
             "enum": [
@@ -28,7 +31,8 @@
               "ashby"
             ],
             "type": "string",
-            "title": "Source"
+            "title": "Source",
+            "description": "source value."
           }
         },
         "required": [
@@ -58,13 +62,15 @@
       "editor": "stringList",
       "prefill": [],
       "title": "Departments / teams (contains any)",
-      "type": "array"
+      "type": "array",
+      "description": "departments value."
     },
     "excludeKeywords": {
       "editor": "stringList",
       "prefill": [],
       "title": "Exclude keywords",
-      "type": "array"
+      "type": "array",
+      "description": "excludeKeywords value."
     },
     "includeDescription": {
       "default": false,
@@ -90,13 +96,15 @@
       "minimum": 1,
       "prefill": 1000,
       "title": "Max jobs total",
-      "type": "integer"
+      "type": "integer",
+      "description": "maxJobs value."
     },
     "maxJobsPerBoard": {
       "minimum": 1,
       "prefill": 200,
       "title": "Max jobs per board",
-      "type": "integer"
+      "type": "integer",
+      "description": "maxJobsPerBoard value."
     },
     "postedAfter": {
       "description": "Only jobs published/updated at or after this date, e.g. 2026-12-01. Use for daily new-job monitoring.",
@@ -108,7 +116,8 @@
     "remoteOnly": {
       "default": false,
       "title": "Remote only",
-      "type": "boolean"
+      "type": "boolean",
+      "description": "remoteOnly value."
     }
   },
   "required": [
