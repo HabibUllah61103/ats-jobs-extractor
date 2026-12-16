@@ -1,6 +1,6 @@
 FROM apify/actor-node:22 AS builder
 COPY package*.json tsconfig.json ./
-RUN npm install --include=dev
+RUN npm ci --include=dev
 COPY src ./src
 RUN npm run build && npm prune --omit=dev
 
